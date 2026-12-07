@@ -26,7 +26,7 @@
 - **[WAKE MCP](https://omodaka9375.github.io/wake/)** — Post-mortem MCP for AI agents.
 - **[GitLike](https://gitlike.dev)** — Decentralized Git: IPFS repos, Ethereum auth, federated.
 - **[Velocity.js](https://velocity-js.info)** — JS performance library (prefetching, caching, PWA).
-- **[Raccine](https://github.com/Omodaka9375/Raccine)** — Award-winning ransomware prevention.
+- **[Raccine](https://github.com/Omodaka9375/Raccine)** — Ransomware prevention.
 - **[PeerWeb](https://peerweb.lol)** — Decentralized website hosting on WebTorrent.
 
 ## 🚀 Latest Contributions
