@@ -13,20 +13,21 @@
 [Writings and projects](https://omodaka9375.github.io/portfolio/)
 
 ## 📂 Things I've Built
-
-- **[KAI](https://github.com/Omodaka9375/kai)** — Cross-platform, compact and fast AI terminal emulator
-- **[Browserr](https://github.com/Omodaka9375/browserr)** — Servo-based headless browser engine for AI agents
-- **[DNSi](https://github.com/Omodaka9375/DNSi)** - Internal knowledge and small tools, delivered by DNS
-- **[ActDown](https://github.com/Omodaka9375/actdown)** — Actionable Markdown. A Markdown superset that agents can read, write, and operate
-- **[UGREEN NAS MCP](https://github.com/Omodaka9375/ugnas-mcp)** - A Model Context Protocol server for UGREEN NAS running UGOS  
-- **[NetExpert MCP](https://github.com/Omodaka9375/netexpert-mcp)** - Cross-platform local-network diagnostics & security-posture MCP server 
-- **[AI In A Shell](https://github.com/Omodaka9375/ai-in-a-shell)** — Natural language → commands via shell
-- **[FADE](https://github.com/Omodaka9375/fade)** — KV cache compression for LLM inference (3.5–12× smaller)
-- **[WAKE MCP](https://omodaka9375.github.io/wake/)** — Post-mortem MCP for AI agents
-- **[GitLike](https://gitlike.dev)** — Decentralized Git: IPFS repos, Ethereum auth, federated
-- **[Velocity.js](https://velocity-js.info)** — JS performance library (prefetching, caching, PWA)
-- **[Raccine](https://github.com/Omodaka9375/Raccine)** — Award-winning ransomware prevention
-- **[PeerWeb](https://peerweb.lol)** — Decentralized website hosting on WebTorrent
+- **[POET](https://github.com/Omodaka9375/structurerag)** — A small, thread-safe programming language with parallelism.
+- **[StructureRAG](https://github.com/Omodaka9375/structurerag)** — Deterministic RAG with full source traceability.
+- **[KAI](https://github.com/Omodaka9375/kai)** — Cross-platform, compact and fast AI terminal emulator.
+- **[Browserr](https://github.com/Omodaka9375/browserr)** — Servo-based headless browser engine for AI agents.
+- **[DNSi](https://github.com/Omodaka9375/DNSi)** — Internal knowledge and small tools, delivered by DNS.
+- **[ActDown](https://github.com/Omodaka9375/actdown)** — Actionable Markdown. A Markdown superset that agents can read, write, and operate.
+- **[UGREEN NAS MCP](https://github.com/Omodaka9375/ugnas-mcp)** — A Model Context Protocol server for UGREEN NAS running UGOS.
+- **[NetExpert MCP](https://github.com/Omodaka9375/netexpert-mcp)** — Cross-platform local-network diagnostics & security-posture MCP server.
+- **[AI In A Shell](https://github.com/Omodaka9375/ai-in-a-shell)** — Natural language → commands via shell.
+- **[FADE](https://github.com/Omodaka9375/fade)** — KV cache compression for LLM inference (3.5–12× smaller).
+- **[WAKE MCP](https://omodaka9375.github.io/wake/)** — Post-mortem MCP for AI agents.
+- **[GitLike](https://gitlike.dev)** — Decentralized Git: IPFS repos, Ethereum auth, federated.
+- **[Velocity.js](https://velocity-js.info)** — JS performance library (prefetching, caching, PWA).
+- **[Raccine](https://github.com/Omodaka9375/Raccine)** — Award-winning ransomware prevention.
+- **[PeerWeb](https://peerweb.lol)** — Decentralized website hosting on WebTorrent.
 
 ## 🚀 Latest Contributions
 
